@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Shivam</title>
+
+<link rel="stylesheet" href="css/projects.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="glass-nav">
+  <h3>Shivam.</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="projects-section">
+
+<h1 class="page-title">My Projects</h1>
+
+<!-- PROJECT CARD -->
+<div class="project-card"
+     onclick="openModal(this)"
+
+     data-title="3D Portfolio Website"
+     data-description="Modern animated 3D portfolio built with glass UI, smooth animations and responsive design."
+     data-images="assets/images/image 1.png,assets/images/image 2.png,assets/images/image 3.png"
+     data-cost="₹15,000"
+     data-timeline="10 Days"
+     data-live="preview/index.html">
+
+  <div class="project-image">
+    <img src="assets/images/home page.png">
+  </div>
+
+  <div class="project-content">
+    <h2>3D Portfolio Website</h2>
+    <p>Modern animated 3D portfolio built with advanced UI effects.</p>
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="projectModal">
+
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">×</span>
+
+    <h2 id="modalTitle"></h2>
+
+    <div class="slider">
+      <img id="slideImage">
+      <div class="slider-controls">
+        <button onclick="prevSlide()">‹</button>
+        <button onclick="nextSlide()">›</button>
+      </div>
+    </div>
+
+    <div class="modal-details">
+
+      <p id="modalDescription"></p>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <h4>💰 Cost</h4>
+          <p id="modalCost"></p>
+        </div>
+
+        <div class="meta-box">
+          <h4>⏳ Timeline</h4>
+          <p id="modalTimeline"></p>
+        </div>
+      </div>
+
+      <button class="live-btn" id="livePreviewBtn">
+        🔗 Live Preview
+      </button>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================= PREVIEW FORM ================= -->
+
+<div class="preview-form-modal" id="previewFormModal">
+
+  <div class="preview-form-content">
+    <span class="close" onclick="closePreviewForm()">×</span>
+
+    <h2>Enter Your Details</h2>
+
+    <input type="text" id="clientName" placeholder="Your Name *">
+    <input type="text" id="clientTitle" placeholder="Your Title">
+    <input type="text" id="clientCompany" placeholder="Company Name">
+    <input type="email" id="clientEmail" placeholder="Email *">
+
+    <button id="startPreviewBtn">Start Preview</button>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Shivam Shakya. All rights reserved.
+</footer>
+
+<script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+/* =========================
+   GLOBAL
+========================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  min-height:100vh;
+  color:#fff;
+  overflow-x:hidden;
+  background: linear-gradient(
+    135deg,
+    #0f0c29,
+    #1a1440,
+    #09061a
+  );
+  background-size:400% 400%;
+  animation: gradientBG 12s ease infinite;
+  position:relative;
+}
+
+/* Animated Gradient */
+@keyframes gradientBG{
+  0%{ background-position:0% 50%; }
+  50%{ background-position:100% 50%; }
+  100%{ background-position:0% 50%; }
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.glass-nav{
+  position:fixed;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+  width:90%;
+  padding:16px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(20px);
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,.15);
+  z-index:999;
+}
+
+.glass-nav ul{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.glass-nav a{
+  text-decoration:none;
+  color:#fff;
+  opacity:.85;
+  transition:.3s;
+}
+
+.glass-nav a:hover,
+.glass-nav a.active{
+  opacity:1;
+  color:#9b8cff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.about-hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding-top:120px;
+}
+
+.about-hero-inner{
+  display:flex;
+  align-items:center;
+  gap:80px;
+}
+
+/* Profile Photo */
+.about-photo{
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#6a5cff,#b58cff);
+  padding:6px;
+  box-shadow:
+    0 40px 120px rgba(123,108,255,.6),
+    inset 0 0 30px rgba(255,255,255,.3);
+}
+
+.about-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+.about-hero-text h1{
+  font-size:64px;
+}
+
+.about-hero-text span{
+  color:#9b8cff;
+}
+
+.about-hero-text p{
+  margin-top:15px;
+  opacity:.85;
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* =========================
+   ABOUT CARD
+========================= */
+.about-main{
+  display:flex;
+  justify-content:center;
+  padding:100px 20px;
+}
+
+.about-card{
+  max-width:750px;
+  padding:50px;
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(20px);
+  border-radius:30px;
+  border:1px solid rgba(255,255,255,.15);
+  box-shadow:0 40px 120px rgba(0,0,0,.5);
+  line-height:1.7;
+}
+
+/* =========================
+   EXPERIENCE TIMELINE
+========================= */
+.experience{
+  padding:0 8%;
+  margin-top:100px;
+}
+
+.experience h2{
+  font-size:36px;
+  margin-bottom:40px;
+}
+
+.timeline{
+  border-left:2px solid #6a5cff;
+  padding-left:30px;
+}
+
+.timeline-item{
+  margin-bottom:40px;
+}
+
+.timeline-item h3{
+  margin-bottom:5px;
+  color:#9b8cff;
+}
+
+.timeline-item p{
+  opacity:.8;
+}
+
+/* =========================
+   SKILLS
+========================= */
+.skills{
+  padding:0 8%;
+  margin-top:120px;
+}
+
+.skills h2{
+  font-size:36px;
+  margin-bottom:40px;
+}
+
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:30px;
+}
+
+.skill-card{
+  padding:30px;
+  text-align:center;
+  border-radius:20px;
+  background:linear-gradient(145deg,#1a1440,#0e0a25);
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+  transition:.4s ease;
+}
+
+.skill-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 30px 80px rgba(123,108,255,.5);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+  text-align:center;
+  padding:40px;
+  margin-top:120px;
+  opacity:.6;
+  font-size:14px;
+}
+
+/* =========================
+   BACKGROUND BLOBS
+========================= */
+.blob{
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle,#7b6cff,transparent);
+  filter:blur(150px);
+  z-index:-1;
+  opacity:.7;
+  animation: float 10s ease-in-out infinite alternate;
+}
+
+.blob1{ top:-100px; left:-100px; }
+.blob2{ bottom:-100px; right:-100px; }
+
+@keyframes float{
+  0%{ transform:translateY(0px); }
+  100%{ transform:translateY(40px); }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:900px){
+  .about-hero-inner{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .about-hero-text h1{
+    font-size:42px;
+  }
+
+  .about-card{
+    padding:30px;
+  }
+}

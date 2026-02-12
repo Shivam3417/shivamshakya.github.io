@@ -1,0 +1,54 @@
+/* ================= MOBILE RESPONSIVE FIX ================= */
+
+@media (max-width: 900px){
+
+  /* NAV */
+  .glass-nav{
+    padding:12px 20px;
+  }
+
+  .glass-nav ul{
+    gap:15px;
+    font-size:14px;
+  }
+
+  /* HERO */
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .avatar{
+    width:220px;
+    height:220px;
+  }
+
+  .hero-text h1{
+    font-size:32px;
+  }
+
+  /* ABOUT */
+  .about{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .about-stats{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  /* SKILLS */
+  .skills-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  /* PROJECTS */
+  .projects-grid{
+    grid-template-columns:1fr;
+  }
+
+  section{
+    padding:60px 5%;
+  }
+}

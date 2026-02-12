@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | Shivam Shakya</title>
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="glass-nav">
+  <h3>Shivam.</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+  <!-- LEFT SIDE -->
+  <div class="contact-left glass-card">
+    <h2>Contact Details</h2>
+
+    <div class="info">
+      <span>📧</span>
+      <p>shivamshakya3417@gmail.com</p>
+    </div>
+
+    <div class="info">
+      <span>📞</span>
+      <p>+91 9648915959</p>
+    </div>
+
+    <div class="info">
+      <span>📍</span>
+      <p>India</p>
+    </div>
+
+    <div class="socials">
+      <a href="#">LinkedIn</a>
+      <a href="https://github.com/Shivam3417">GitHub</a>
+      <a href="https://www.instagram.com/webwithshivam/?hl=en">Instagram</a>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="contact-right glass-card">
+    <h2>Send a Message</h2>
+
+    <!-- EMAIL FORM -->
+    <form action="https://formsubmit.co/shivamshakya3417@gmail.com" method="POST">
+
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+      <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Portfolio Message 🚀">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_replyto" value="%email%">
+      <input type="hidden" name="_next" value="thankyou.html">
+
+      <button type="submit">Send Message 🚀</button>
+    </form>
+
+    <!-- WHATSAPP BUTTON -->
+    <button type="button" id="whatsappBtn" class="whatsapp-btn">
+      💬 Send via WhatsApp
+    </button>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Shivam Shakya. All rights reserved.
+</footer>
+
+<!-- WHATSAPP SCRIPT -->
+<script>
+document.getElementById("whatsappBtn").addEventListener("click", function () {
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  if (!name || !email || !phone) {
+    alert("Please fill Name, Email and Phone first.");
+    return;
+  }
+
+  const yourWhatsAppNumber = "919648915959"; // without +
+
+  const text =
+`Hello Shivam,
+I visited your portfolio and want to connect.
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Message: ${message}`;
+
+  const url = `https://wa.me/${yourWhatsAppNumber}?text=${encodeURIComponent(text)}`;
+
+  window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Message Sent | Aryan Sharma</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:radial-gradient(circle at top,#1a1a3d,#060611);
+      color:#fff;
+      overflow:hidden;
+    }
+
+    .card{
+      background:rgba(255,255,255,.08);
+      backdrop-filter:blur(20px);
+      border:1px solid rgba(255,255,255,.15);
+      padding:50px 60px;
+      border-radius:30px;
+      text-align:center;
+      box-shadow:0 40px 120px rgba(0,0,0,.6);
+      animation:fadeUp 1s ease forwards;
+    }
+
+    .check{
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      background:linear-gradient(135deg,#6a5cff,#b58cff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:46px;
+      margin:0 auto 25px;
+      animation:pop 0.6s ease forwards;
+    }
+
+    h1{
+      font-size:32px;
+      margin-bottom:12px;
+    }
+
+    p{
+      opacity:.85;
+      margin-bottom:30px;
+    }
+
+    a{
+      display:inline-block;
+      padding:14px 30px;
+      border-radius:30px;
+      background:linear-gradient(135deg,#6a5cff,#b58cff);
+      color:#fff;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    a:hover{
+      transform:translateY(-3px);
+      box-shadow:0 20px 50px rgba(155,140,255,.6);
+    }
+
+    /* Animations */
+    @keyframes pop{
+      0%{transform:scale(0)}
+      100%{transform:scale(1)}
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="check">✔</div>
+    <h1>Message Sent!</h1>
+    <p>Thanks for reaching out. I’ll get back to you very soon 🚀</p>
+    <a href="index.html">Back to Home</a>
+  </div>
+
+</body>
+</html>

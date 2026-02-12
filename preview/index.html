@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Preview</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Portfolio</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="client-badge">
+      <span>Demo For</span>
+      <strong id="previewUserCompany"></strong>
+    </div>
+
+    <h1 id="previewUserName">Your Name</h1>
+    <h3 id="previewUserTitle">Professional Title</h3>
+
+    <p class="hero-desc">
+      Crafting modern, high-performance digital experiences with elegant design and scalable development.
+    </p>
+
+    <button class="cta">Hire Me</button>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate web developer focused on building clean UI, smooth animations and professional portfolio systems.
+    This is a live preview demo version.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <h2>Skills</h2>
+
+  <div class="skill-grid">
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">UI/UX</div>
+    <div class="skill-card">Responsive Design</div>
+    <div class="skill-card">Animations</div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <h2>Featured Projects</h2>
+
+  <div class="work-grid">
+    <div class="work-card">Project 1</div>
+    <div class="work-card">Project 2</div>
+    <div class="work-card">Project 3</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Let's Work Together</h2>
+  <p>Interested in building something amazing? Let's connect.</p>
+<br>
+  <button class="cta">Contact Now</button>
+</section>
+
+<footer>
+  © 2026 Portfolio Preview | Demo Version
+</footer>
+
+<script>
+window.onload = function(){
+
+  const name = sessionStorage.getItem("previewName");
+  const title = sessionStorage.getItem("previewTitle");
+  const company = sessionStorage.getItem("previewCompany");
+
+  if(name){
+    document.getElementById("previewUserName").innerText = name;
+  }
+
+  if(title){
+    document.getElementById("previewUserTitle").innerText = title;
+  }
+
+  if(company){
+    document.getElementById("previewUserCompany").innerText = company;
+  }
+
+  sessionStorage.clear();
+}
+</script>
+
+</body>
+</html>
